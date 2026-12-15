@@ -14,6 +14,6 @@ Le workflow `.github/workflows/release.yml` crée la release GitHub avec les not
 
 ## Points de vigilance
 
-- Pousser un tag existant ne relance pas le workflow : utilisez un nouveau numéro de version.
-- Le tag doit pointer sur un commit déjà fusionné dans `main`.
+- Ne réutilisez jamais un numéro de version déjà publié : créez une nouvelle version.
+- Le tag est créé depuis `main` à jour, comme indiqué ci-dessus.
 - Le [CHANGELOG.md](https://github.com/DavidKRK/davidkrk-automation-backend/blob/main/CHANGELOG.md) résume les versions ; le détail reste dans les [releases GitHub](https://github.com/DavidKRK/davidkrk-automation-backend/releases).
